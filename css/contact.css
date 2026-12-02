@@ -1,0 +1,115 @@
+/* Zenora Contact page. Loads after menu.css (fonts, colors, header, nav, footer). */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 32px;
+  align-items: stretch;
+  padding: 14px 0 40px;
+}
+
+/* ---------- Cards with stacked-paper depth (shadows only, so nothing covers the card) ---------- */
+.contact-card {
+  background: var(--beige);
+  border: 1px solid rgba(169, 113, 59, 0.18);
+  border-radius: 14px;
+  padding: 28px 28px 32px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 10px 0 -5px var(--beige-dark),
+    0 18px 0 -10px #CBBDA9,
+    0 24px 30px -8px rgba(28, 25, 23, 0.30);
+  animation: rise 0.8s ease backwards;
+}
+
+.form-card { animation-delay: 0.15s; }
+
+/* ---------- Details column ---------- */
+.detail { padding-bottom: 18px; margin-bottom: 18px; border-bottom: 1px solid rgba(169, 113, 59, 0.35); }
+.detail:last-child { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+
+/* Primary font headings */
+.detail h2,
+.form-title {
+  font-family: var(--font-primary);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+  text-shadow: 0 1px 2px rgba(28, 25, 23, 0.22);
+}
+
+.form-title { font-size: 32px; margin-bottom: 18px; }
+
+/* Tertiary font values: no text-shadow */
+.detail address { font-style: normal; font-size: 16px; line-height: 1.7; }
+.detail p { font-size: 16px; }
+
+.detail a {
+  color: var(--bronze-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.detail a:hover { color: var(--bronze); }
+
+.hours { list-style: none; }
+.hours li { display: flex; justify-content: space-between; padding: 2px 0; font-size: 16px; }
+
+/* ---------- Form ---------- */
+.field { display: flex; flex-direction: column; margin-bottom: 14px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.row.three { grid-template-columns: 1.3fr 1fr 0.8fr; }
+
+/* Secondary font labels */
+label {
+  font-family: var(--font-secondary);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  text-shadow: 0 1px 1px rgba(28, 25, 23, 0.18);
+}
+
+input, select, textarea {
+  font-family: var(--font-tertiary);
+  font-size: 15px;
+  color: var(--obsidian);
+  background: var(--offwhite);
+  border: 1px solid rgba(169, 113, 59, 0.55);
+  border-radius: 8px;
+  padding: 10px 12px;
+  width: 100%;
+  box-shadow: inset 0 1px 3px rgba(28, 25, 23, 0.12);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea { resize: vertical; min-height: 96px; }
+
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--bronze-deep);
+  box-shadow: inset 0 1px 3px rgba(28, 25, 23, 0.12), 0 0 0 3px rgba(169, 113, 59, 0.25);
+}
+
+button {
+  font-family: var(--font-secondary);
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: var(--offwhite);
+  background: var(--obsidian);
+  border: 0;
+  border-radius: 8px;
+  padding: 12px 28px;
+  cursor: pointer;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+  transition: background-color 0.3s ease;
+}
+
+button:hover { background-color: var(--bronze-deep); }
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-card { animation: none; }
+  input, select, textarea, button { transition: none; }
+}

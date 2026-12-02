@@ -1,0 +1,114 @@
+/* Zenora footer. Self-contained so it works on every page.
+   Fonts (Italianno, Cormorant Garamond, Jost, Lora) are already declared by each page's own CSS. */
+
+.zen-footer {
+  margin-top: 32px;
+  background: #1C1917;
+  color: #F2EEE8;
+  border-radius: 14px;
+  padding: 36px 40px 22px;
+  font-family: "Lora", Georgia, serif;
+  box-shadow: 0 18px 30px -12px rgba(28, 25, 23, 0.45);
+}
+
+.zf-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #A9713B;
+}
+
+/* ---------- Brand ---------- */
+.zf-logo {
+  display: inline-flex;
+  align-items: baseline;
+  text-decoration: none;
+}
+
+.zf-z {
+  font-family: "Italianno", cursive;
+  font-size: 72px;
+  line-height: 1;
+  color: #C48A4E;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+.zf-rest {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 40px;
+  letter-spacing: 1px;
+  margin-left: -4px;
+  color: #F2EEE8;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.55);
+}
+
+.zf-reg {
+  font-family: "Jost", "Segoe UI", sans-serif;
+  font-size: 14px;
+  color: #C48A4E;
+  margin-left: 3px;
+  align-self: flex-start;
+  margin-top: 14px;
+}
+
+.zf-tag {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: 20px;
+  color: #D8CCBC;
+  margin-top: 2px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* ---------- Follow us ---------- */
+.zf-follow { text-align: right; }
+
+.zf-follow h2 {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+  color: #F2EEE8;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.zf-social { list-style: none; display: flex; gap: 12px; justify-content: flex-end; }
+
+.zf-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #A9713B;
+  border-radius: 50%;
+  color: #F2EEE8;
+  transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.zf-social a:hover,
+.zf-social a:focus-visible {
+  background-color: #8F5B2B;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 16px -6px rgba(0, 0, 0, 0.6);
+  outline: none;
+}
+
+/* ---------- Legal lines (body font, no text-shadow) ---------- */
+.zf-legal { text-align: center; padding-top: 18px; }
+.zf-legal p { font-size: 14px; line-height: 1.7; color: #D8CCBC; }
+.zf-legal sup { font-size: 10px; line-height: 0; }
+.zf-marks { font-size: 13px; opacity: 0.85; }
+.zf-credit { margin-top: 6px; color: #F2EEE8; }
+
+@media (prefers-reduced-motion: reduce) {
+  .zf-social a { transition: none; }
+  .zf-social a:hover { transform: none; }
+}
