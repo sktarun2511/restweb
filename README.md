@@ -1,11 +1,9 @@
 # EX 05 Restaurant Website
+ 
 
-**Name:** TARUN K  
-**Register Number:** 26015012
 
-## Date:
-02-12-2026
-
+## Date: 02-12-2026
+## Register Number: 26015012
 ## AIM:
 To develop a static restaurant website named **ZENORA – SIMPLY EXCEPTIONAL** to showcase its food items, services, administration, and contact information using HTML and CSS.
 
