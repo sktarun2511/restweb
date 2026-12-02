@@ -5,7 +5,7 @@
 ## Date: 02-12-2026
 ## Register Number: 26015012
 ## AIM:
-To develop a static restaurant website named **ZENORA – SIMPLY EXCEPTIONAL** to showcase its food items, services, administration, and contact information using HTML and CSS.
+To develop a static restaurant website named **ZENORA – Four Kitchen, One Table** to showcase its food items, services, administration, and contact information using HTML and CSS.
 
 ## DESIGN STEPS:
 
